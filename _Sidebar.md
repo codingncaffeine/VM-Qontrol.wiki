@@ -13,4 +13,5 @@
 - [[Command Line vmq]]
 - [[Importing Machines]]
 - [[Troubleshooting]]
+- [[Security and Safety]]
 - [[FAQ]]

@@ -29,6 +29,7 @@ It is for people who want a library of machines with guided setup, and a setting
 | [[Command Line vmq]] | The `vmq` command reference |
 | [[Importing Machines]] | From VMware, VirtualBox, OVA, libvirt |
 | [[Troubleshooting]] | Fixes for common problems |
+| [[Security and Safety]] | What runs as you, what asks for a password, how files from others are checked, and how your data survives failures |
 | [[FAQ]] | Short answers |
 
 ## License

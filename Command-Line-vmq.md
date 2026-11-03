@@ -11,10 +11,12 @@ Usage: vmq <command> [options]
   inspect MACHINE     Show a machine's settings, anything missing, and the QEMU command it would start.
   detect FILE.iso     Name the operating system on an installer disc.
   create NAME [--iso FILE] [--os OS] [--disk-gib N] [--memory-mib N] [--cores N] [--bios] [--tpm] [--[no-]secure-boot]
-         [--easy-install --user NAME [--password P] [--edition N] [--key KEY] [--lean] [--drivers virtio-win.iso] [--first-logon CMD]]
+         [--easy-install --user NAME [--password-file FILE|-] [--edition N] [--key KEY] [--lean] [--drivers virtio-win.iso] [--first-logon CMD]]
                       Make a new machine in the library (the system is detected from --iso when --os is left out).
                       --easy-install installs Windows, Ubuntu, Fedora/RHEL or Debian with no questions
-                      (Linux needs --password; --power-off-when-done stops the machine after installing).
+                      (Linux needs a password; --power-off-when-done stops the machine after installing).
+                      --password-file reads the account's password from FILE, or from standard input with "-";
+                      --password P still works, but every user of this computer can read it in the process list.
                       --lean (Windows) removes the bundled promotions, games and ads while installing.
   template MACHINE [--undo]
                       Make a machine that is off into a template (never started, only cloned), or back.
@@ -59,7 +61,7 @@ Check this computer, then make and start a Linux machine that installs itself:
 
 ```
 vmq doctor
-vmq create demo --iso ~/Downloads/ubuntu.iso --easy-install --user me --password secret
+read -rs pw && printf %s "$pw" | vmq create demo --iso ~/Downloads/ubuntu.iso --easy-install --user me --password-file -
 vmq start demo
 vmq status demo
 ```
