@@ -11,7 +11,7 @@ needs no password.
 In your library folder (change it in Preferences, under **LIBRARY**). Each machine is one folder with its disks and settings. **Show in file manager** opens it.
 
 **Does it send data anywhere?**
-No usage data, and no update checks. It goes online only to download a system you chose, Windows from Microsoft, or the guest tools.
+No usage data, and no update checks of its own. It goes online only to download a system you chose, Windows from Microsoft, or the guest tools, and asks GitHub for the newest release only when you press **Check for updates** (Preferences → About, or Ctrl+K → About VM Qontrol).
 
 **Which operating systems work?**
 Windows (10 and 11 downloads from Microsoft's catalog), the major Linux distributions, macOS and many others from the quickget catalog (needs `quickemu`), or any system from your own disc image. Easy Install covers Windows, Ubuntu, Fedora and Debian.
