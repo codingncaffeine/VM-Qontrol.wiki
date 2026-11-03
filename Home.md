@@ -1,6 +1,6 @@
 # VM Qontrol
 
-VM Qontrol is a Linux desktop app that creates, runs and fine-tunes virtual machines with QEMU and KVM. It needs no daemon and no root. Each machine lives in one portable folder.
+VM Qontrol is a Linux desktop app that creates, runs and fine-tunes virtual machines with QEMU and KVM. It runs as you, with no background service, and each machine lives in one portable folder. A few host changes (PCI handover, nested virtualization, huge pages, host drives, serial port access) ask for your password once through the desktop's own prompt; USB passthrough needs none.
 
 It is for people who want a library of machines with guided setup, and a settings dialog that explains every option and shows the recommended value. If you know VMware Workstation, many keys will feel familiar (Ctrl+B to power on, Ctrl+E to shut down).
 
