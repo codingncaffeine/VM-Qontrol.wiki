@@ -1,7 +1,11 @@
 # FAQ
 
 **Does it need root or a daemon?**
-No. Machines run as your user. A few host changes (host drives, PCI handover, huge pages) ask for a password through polkit when you use them.
+VM Qontrol and its machines run as you, with no background service. Your account needs access to `/dev/kvm` (most
+distributions give it by default, or through the `kvm` group). A few host changes ask for your password once, through the
+desktop's own prompt, and only when you use them: PCI handover, turning on nested virtualization, huge pages, host drives,
+serial port access (it adds you to the `uucp` group), and reading a root-only libvirt disk on import. USB passthrough
+needs no password.
 
 **Where are my machines?**
 In your library folder (change it in Preferences, under **LIBRARY**). Each machine is one folder with its disks and settings. **Show in file manager** opens it.
