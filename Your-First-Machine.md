@@ -1,0 +1,56 @@
+# Your First Machine
+
+Click **+  New machine** (or press Ctrl+N, or **Create a virtual machine** on the welcome page). The wizard asks where the system comes from.
+
+## Choose a source
+
+| Choice | What it does |
+|--------|--------------|
+| **Installer disc image** | Pick an `.iso` you downloaded (**Choose disc image…**, or drop the file on the page). The system on it is detected. |
+| **Download a system** | Pick from the catalog. VM Qontrol downloads and checks it. |
+| **Install later** | Makes the machine now with an empty disk. Attach an installer from Settings later. |
+| **From a template** | Makes a copy of a template. See below. |
+
+If the detection is wrong, choose the right system under **Which system is this?**. The system decides the virtual hardware: processor features, disk and network adapters, and firmware.
+
+## Windows from Microsoft
+
+In **Download a system**, Windows 10 and Windows 11 come straight from Microsoft's own catalog. VM Qontrol checks the download and turns it into an installer disc. This needs the Windows download tools (see [[Installing]]; `vmq doctor` names them). Pick the **Edition to install**. Pro suits most people, and your license key decides which edition you may activate.
+
+Other systems, including macOS, come from the quickget catalog, which needs `quickemu` installed.
+
+**Lean Windows** (**Recommended: without the extras**) leaves out Xbox, news, Teams, Copilot, ads and suggested apps. Store, Edge and the everyday apps stay. You can set the default in **Preferences**.
+
+## Easy Install (unattended)
+
+For Windows, Ubuntu, Fedora and Debian, the wizard asks **Yes: install it with no questions** or **No: I will answer the installer myself**. If you say yes, you give:
+
+- **User name** and **Password**
+- **Product key** (optional, Windows)
+- **Language and region** and **Time zone**
+- **Guest tools**: **Recommended: install them** or **Without them** (Windows)
+
+The machine then installs itself. A card on the machine's page shows progress and says when it is done. Linux Easy Install needs a password. The command line has the same feature: see [[Command Line vmq]].
+
+If you did not set it up in the wizard, the machine's page offers **Set up Easy Install…**, **Power on and install**, **I will install it myself** and **Use my own disc image…**.
+
+## From a template
+
+Choose **From a template**, pick the **Template**, then the **Kind of copy**:
+
+- **Linked (recommended)**: ready in seconds, almost no space. The new machine shares the template's disks, kept read-only, and keeps its own changes.
+- **Full**: its own copy of everything. Choose it for a machine that will live long or move to another computer.
+
+See [[Snapshots, Suspend and Clones|Snapshots-Suspend-and-Clones]] for how to make a template.
+
+## Name and hardware
+
+Name the machine. It is stored under your library folder (**Keep it somewhere else…** changes that). The **Hardware** page shows the recommended **Memory (GB)**, **Processors** and **Disk (GB)**, plus **UEFI firmware**, **Secure Boot** and **TPM 2.0**. All of it can be changed later in [[Machine Settings]].
+
+On the last page, **Ready to create**, you can power the machine on right away. If you want the same choice every time, set **Power on when created** in Preferences.
+
+## After it is made
+
+Press **Power on**, then **Open screen**. Install the [[Guest Tools]] if you did not choose them in the wizard.
+
+macOS note: the first start shows OpenCore's boot picker, which boots Apple's recovery image. Choose **Reinstall macOS** and pick the empty disk. See [[Troubleshooting]] if it feels slow.
