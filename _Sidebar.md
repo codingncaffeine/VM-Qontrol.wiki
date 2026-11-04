@@ -1,6 +1,7 @@
 **VM Qontrol**
 
 - [[Home]]
+- [[Getting Started]]
 - [[Installing]]
 - [[Your First Machine]]
 - [[Guest Tools]]

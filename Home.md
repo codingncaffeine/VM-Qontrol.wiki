@@ -17,6 +17,7 @@ It is for people who want a library of machines with guided setup, and a setting
 
 | Page | What is in it |
 |------|---------------|
+| [[Getting Started]] | From nothing to a running machine in three steps |
 | [[Installing]] | Packages, tarballs, and the host check |
 | [[Your First Machine]] | The New machine wizard |
 | [[Guest Tools]] | Copy and paste, screen resizing, clean shutdown |
