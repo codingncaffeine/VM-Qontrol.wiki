@@ -31,6 +31,7 @@ It is for people who want a library of machines with guided setup, and a setting
 | [[Importing Machines]] | From VMware, VirtualBox, OVA, libvirt |
 | [[Troubleshooting]] | Fixes for common problems |
 | [[Security and Safety]] | What runs as you, what asks for a password, how files from others are checked, and how your data survives failures |
+| [[Download Sources and Verification]] | Where every download and program comes from, and how each is checked |
 | [[FAQ]] | Short answers |
 
 ## License

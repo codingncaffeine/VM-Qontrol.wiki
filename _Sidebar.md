@@ -16,4 +16,5 @@
 - [[Importing Machines]]
 - [[Troubleshooting]]
 - [[Security and Safety]]
+- [[Download Sources and Verification]]
 - [[FAQ]]

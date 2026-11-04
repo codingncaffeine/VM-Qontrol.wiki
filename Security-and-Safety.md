@@ -71,9 +71,12 @@ Treat a machine someone sent you like any other download. VM Qontrol checks it l
 
 ## Downloads
 
-- Windows comes from Microsoft's own catalog, fetched over HTTPS; every file is checked against the catalog's checksum
-  before use.
+- Windows comes from Microsoft's own catalog. The catalog is fetched over HTTPS, and every image file is checked against
+  the catalog's checksum before use.
+- Ready-made Linux images are checked against the checksum their distribution publishes, and WinFsp against a checksum
+  built into VM Qontrol.
 - The VirtIO driver disc is fetched over HTTPS and checked to be a real driver disc (size, label and contents) before use.
+- [[Download Sources and Verification]] lists every source, how each one is checked, and what is not checked yet.
 
 ## Reporting a problem
 
