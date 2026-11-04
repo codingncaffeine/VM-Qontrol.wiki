@@ -19,7 +19,7 @@ Open **Settings** on the machine's page (Ctrl+D). Every setting shows when it ta
 | **Serial port** | The console shown on the machine's **Console** tab. Also lists **THIS COMPUTER'S SERIAL PORTS** to hand over. |
 | **Performance** | Off until you choose it. **Set up for gaming**, **Pin processors**, **An I/O thread for each disk**, **Huge pages**, **LOOKING GLASS** shared memory, and **PCI DEVICES** (**Show every device**, **Hand over**). |
 | **Boot and devices** | **Boot order** (BIOS machines), **Boot menu at every power on**, **Random-number generator**, **Memory ballooning**, **Watchdog**, **Report crashes (pvpanic)**, **VirtIO socket (vsock)**. |
-| **Shared folders** | Share a folder of this computer with the machine (virtiofs). **Share a folder…**, **Read only**, **Stop sharing**. Needs `virtiofsd`. Windows also needs the VirtIO drivers and WinFsp. |
+| **Shared folders** | Share a folder of this computer with the machine. **Share a folder…**, **Read only**, **Stop sharing**. It appears in the machine by itself: a drive named after the folder in Windows, `/mnt/shared/NAME` in Linux. See [[Shared Folders]]. |
 | **AutoProtect** | Take snapshots automatically while the machine runs: **How often** and **How many to keep**. Off by default. |
 | **Advanced** | **Extra QEMU arguments**, one per line, added at the end of the command. A wrong argument stops the machine starting, and the reason is shown. |
 | **Change history** | Every saved change, newest first. **Restore** puts the settings back as they were before that change. |

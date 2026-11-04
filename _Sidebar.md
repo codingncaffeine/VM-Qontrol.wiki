@@ -7,6 +7,7 @@
 - [[Library and Folders]]
 - [[Machine Settings]]
 - [[Snapshots, Suspend and Clones|Snapshots-Suspend-and-Clones]]
+- [[Shared Folders]]
 - [[USB and Device Passthrough]]
 - [[Networking]]
 - [[Keyboard Shortcuts]]

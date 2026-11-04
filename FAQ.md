@@ -36,3 +36,14 @@ Yes. See [[Command Line vmq]].
 
 **What license is it?**
 GPL-3.0-or-later.
+
+## How do I copy files out of a machine, or into one that will not boot?
+
+Turn the machine off, then use ⋯ → **Open its disk here**. The disk opens in your file manager, read-only, so nothing
+in the machine can change. To add or fix files (a broken configuration file, for example), use **Open its disk here
+for changes…**, and take a snapshot first. The machine page shows the open disk with a **Close** button; the machine
+cannot start until it is closed. From a terminal: `vmq open-disk NAME [--write]` and `vmq close-disk NAME`.
+
+This needs libguestfs (Host check names the package). It reads the disk inside a small helper machine of its own, so
+a damaged disk cannot affect this computer. A suspended machine opens read-only only; encrypted disks (BitLocker,
+LUKS) cannot be opened.

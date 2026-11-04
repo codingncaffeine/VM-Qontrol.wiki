@@ -39,6 +39,10 @@ Usage: vmq <command> [options]
   exec MACHINE PROGRAM [ARG...]
                       Run a program inside the guest and print what it printed (needs the guest agent; Windows'
                       agent runs programs only when allowed). The exit code is the program's.
+  share MACHINE FOLDER [--read-only] [--name NAME] / unshare MACHINE NAME|FOLDER
+                      Share a folder of this computer with the machine, from its next power on. It appears in the
+                      machine by itself once the guest tools answer: /mnt/shared/NAME in Linux, a drive named after
+                      the folder in Windows; every start after that mounts it again.
   copy-to MACHINE FILE GUEST-PATH / copy-from MACHINE GUEST-PATH FILE
                       Copy a file into or out of the guest through its agent, with no shared folder or network.
   cable MACHINE on|off

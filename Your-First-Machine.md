@@ -8,6 +8,7 @@ Click **+  New machine** (or press Ctrl+N, or **Create a virtual machine** on th
 |--------|--------------|
 | **Installer disc image** | Pick an `.iso` you downloaded (**Choose disc image…**, or drop the file on the page). The system on it is detected. |
 | **Download a system** | Pick from the catalog. VM Qontrol downloads and checks it. |
+| **Ready-made Linux** | Ubuntu, Debian, Fedora or Alpine from the distribution's own cloud image, ready in seconds with no installer. See below. |
 | **Install later** | Makes the machine now with an empty disk. Attach an installer from Settings later. |
 | **From a template** | Makes a copy of a template. See below. |
 
@@ -33,6 +34,20 @@ For Windows, Ubuntu, Fedora and Debian, the wizard asks **Yes: install it with n
 The machine then installs itself. A card on the machine's page shows progress and says when it is done. Linux Easy Install needs a password. The command line has the same feature: see [[Command Line vmq]].
 
 If you did not set it up in the wizard, the machine's page offers **Set up Easy Install…**, **Power on and install**, **I will install it myself** and **Use my own disc image…**.
+
+## Ready-made Linux
+
+Pick an image (Ubuntu 26.04 or 24.04 LTS, Debian 13 or 12, the newest Fedora Cloud, or Alpine). It comes from the
+distribution's own server, is checked against the checksum the distribution publishes, and is kept, so the next machine
+from it takes seconds. The machine gets its own copy of the disk, grown to the size you choose.
+
+There is no installer: the account page asks only for a user name and, optionally, a password. Your public keys in
+`~/.ssh` sign you in over SSH; with no key there, the password is required. Without a password, the machine's own
+screen signs you in by itself (only you see it, on this computer); with one, the screen asks for it. On first start the machine installs the
+guest tools, so its address, clean shutdown and the SSH command on its page work straight away.
+
+From a terminal: `vmq cloud-images` lists the images; `vmq create NAME --cloud ubuntu-26.04 [--user NAME]
+[--password-file FILE|-] [--ssh-key FILE.pub] [--disk-gib N]` makes one.
 
 ## From a template
 
