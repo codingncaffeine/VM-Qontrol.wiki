@@ -11,6 +11,7 @@ It is for people who want a library of machines with guided setup, and a setting
 - Change memory, processors, disks, network, USB, display and more. Some changes apply while the machine runs.
 - Take snapshots, suspend and resume, clone, and make templates.
 - Hand USB devices, host drives and serial ports to a machine.
+- Open Windows programs as their own windows on your Linux desktop.
 - Control machines from a terminal with the `vmq` command.
 
 ## Pages
@@ -24,6 +25,8 @@ It is for people who want a library of machines with guided setup, and a setting
 | [[Library and Folders]] | Library roots, folders, favorites, search |
 | [[Machine Settings]] | A tour of every Settings page |
 | [[Snapshots-Suspend-and-Clones]] | Going back, saving state, copies, templates |
+| [[Shared Folders]] | Folders from this computer inside a machine |
+| [[Windows Apps]] | Windows programs as their own windows on your desktop |
 | [[USB and Device Passthrough]] | USB, host drives, serial ports, PCI |
 | [[Networking]] | NAT, SSH, private segments, bridges, capture |
 | [[Keyboard Shortcuts]] | Every shortcut and the command palette |

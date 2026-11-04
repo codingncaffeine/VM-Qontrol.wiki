@@ -75,6 +75,8 @@ Treat a machine someone sent you like any other download. VM Qontrol checks it l
   the catalog's checksum before use.
 - Ready-made Linux images are checked against the checksum their distribution publishes, and WinFsp against a checksum
   built into VM Qontrol.
+- Where the publisher signs its downloads (Ubuntu, Debian, Fedora and Alpine), the signature is checked against the
+  publisher's key built into VM Qontrol, including discs downloaded through quickget.
 - The VirtIO driver disc is fetched over HTTPS and checked to be a real driver disc (size, label and contents) before use.
 - [[Download Sources and Verification]] lists every source, how each one is checked, and what is not checked yet.
 

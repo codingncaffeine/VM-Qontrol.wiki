@@ -4,14 +4,19 @@ Use **Import a machine** (Ctrl+O, or the welcome page's **Import a machine…**)
 
 ## What you can bring over
 
-| Source | What to pick |
-|--------|--------------|
-| VMware Workstation | the `.vmx` file |
-| VirtualBox | the `.vbox` file |
-| An OVF appliance | the `.ova` or `.ovf` file |
-| virt-manager or GNOME Boxes (libvirt) | **From virt-manager** lists the machines libvirt keeps; or pick a libvirt `.xml` file |
-| A disk on its own | a `.vmdk`, `.vdi`, `.vhdx`, `.qcow2` or `.img`; a new machine is made around it |
-| A VM Qontrol export | the `.tar` file made by **Export** |
+| Source | What to pick | What comes across |
+|--------|--------------|-------------------|
+| VMware Workstation, Player or Fusion | the `.vmx` file | processors, memory, firmware (Secure Boot, TPM), disks, network, the system |
+| VirtualBox | the `.vbox` file | processors, memory, firmware (Secure Boot, TPM), disks, discs, network, the system |
+| An OVF appliance | the `.ova` or `.ovf` file | processors, memory, firmware, disks, the system |
+| Hyper-V (an export) | the `.vmcx` file in its `Virtual Machines` folder | its disks; firmware and system recognized from the disk (only Hyper-V reads its settings file) |
+| virt-manager or GNOME Boxes (libvirt) | **From virt-manager** lists the machines libvirt keeps; or pick a libvirt `.xml` file | processors, memory, firmware (Secure Boot, TPM), disks, network, the system |
+| A disk on its own | `.vmdk`, `.vdi`, `.vhdx`, `.vhd`, `.qcow2`, `.qcow`, `.qed`, `.hdd`, `.img` or `.raw` | firmware and system recognized from the disk's partitions |
+| A VM Qontrol export | the `.tar` file made by **Export** | everything: disks, firmware, TPM, snapshots, history |
+
+**A disk on its own is recognized.** VM Qontrol reads its partition table, as a computer's firmware would. An EFI system partition means UEFI, and a plain MBR or a BIOS boot partition means BIOS. Windows, Linux, the BSDs and macOS each leave partitions of their own kind. The review page says what it found, and you can change either before importing.
+
+Open it from **Import a machine…** on the welcome page (or Ctrl+K, Import a machine), by dropping the file on the window, or by putting the file in the New machine wizard's disc box.
 
 Libvirt keeps its disks readable only by root. VM Qontrol reads such a disk once through a polkit password prompt.
 

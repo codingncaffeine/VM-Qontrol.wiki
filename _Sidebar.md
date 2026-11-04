@@ -9,6 +9,7 @@
 - [[Machine Settings]]
 - [[Snapshots, Suspend and Clones|Snapshots-Suspend-and-Clones]]
 - [[Shared Folders]]
+- [[Windows Apps]]
 - [[USB and Device Passthrough]]
 - [[Networking]]
 - [[Keyboard Shortcuts]]

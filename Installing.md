@@ -13,7 +13,7 @@ VM Qontrol ships with .NET inside. QEMU and its helpers come from your distribut
 
 In a tarball, `./vmq help` shows the command line. All packages are for x86_64.
 
-The `.deb` depends on QEMU (`qemu-system-x86`, `qemu-utils`) and `ovmf`, and recommends `swtpm`, `swtpm-tools`, `virt-viewer`, `osinfo-db`, `virtiofsd`, `passt` and `spice-client-glib-usb-acl-helper`. The AUR package depends on `qemu-desktop` and `edk2-ovmf`, with the rest optional.
+The `.deb` depends on QEMU (`qemu-system-x86`, `qemu-utils`), `ovmf` and `gpgv` (which checks download signatures), and recommends `swtpm`, `swtpm-tools`, `virt-viewer`, `osinfo-db`, `virtiofsd`, `passt`, `spice-client-glib-usb-acl-helper` and `freerdp3-x11`. The AUR package depends on `qemu-desktop`, `edk2-ovmf`, `freerdp` and `gnupg`, with the rest optional.
 
 ## What it needs from your distribution
 
@@ -33,8 +33,9 @@ Optional:
 | Faster user networking | `passt` | `passt` | `passt` |
 | Windows downloads | `wimlib libisoburn` | `wimtools xorriso libarchive-tools` | `wimlib-utils xorriso bsdtar` |
 | OS download catalog | `quickemu` | `quickemu` | `quickemu` |
+| Download signatures | `gnupg` | `gpgv` | `gnupg2` |
 
-On Alpine, Windows downloads use `wimlib xorriso libarchive-tools`. Alpine has no Secure Boot firmware build, and quickget is not packaged there, so the download catalog is unavailable unless you install quickemu yourself.
+On Alpine, Windows downloads use `wimlib xorriso libarchive-tools`, and download signatures use `gpgv`. Alpine has no Secure Boot firmware build, and quickget is not packaged there, so the download catalog is unavailable unless you install quickemu yourself.
 
 Your account needs access to `/dev/kvm`, through the `kvm` group or your distribution's default rule.
 
