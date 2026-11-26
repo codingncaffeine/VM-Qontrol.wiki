@@ -12,6 +12,20 @@ Open **Preferences** (Ctrl+,) and look under **LIBRARY**.
 
 The welcome page also has **Add machines from a folder…**. Press F5 (**Look for machines again**) after you change things outside the app.
 
+## Downloaded discs and images
+
+Downloads are kept so the next machine of the same system can be made without downloading again:
+
+- **Windows and Omarchy discs** are in the library folder's hidden `.discs` folder.
+- **Systems from the quickget catalog** keep their disc in the folder of the machine made from it.
+- **Ready-made Linux images** are in `~/.local/share/vmqontrol/cloud-images`.
+
+**Disks and discs** (on the welcome page, or from the command palette) lists every one of them with its size and the machines that use it. **Show** opens its folder. **Delete…** deletes it after asking.
+
+A disc a machine was made from can also be deleted from that machine's **Settings**: **Delete file…** on the disc. The question says how much space is freed and which machines use the disc. If a machine has not finished installing, the question says so. A machine that uses the disc must be shut down first. The disc comes out of each machine's settings, and the machines and their disks are kept. **Remove** only takes the disc out of the machine and leaves the file.
+
+A machine made from a ready-made Linux image has its own copy of the disk, so deleting the cached image does not affect it.
+
 ## Folders (groups)
 
 Folders sort machines into groups such as Windows, Linux or Work. They only organize the list. Nothing moves on disk.
