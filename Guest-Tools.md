@@ -34,6 +34,8 @@ When the tools are missing, a **Guest tools not installed** badge also appears n
 
 A Windows machine made with Easy Install and **Recommended: install them** gets the tools for you.
 
+The guest tools are made for Windows 10 and newer. Windows 7 and 8 have none to install: those machines run on the disk, network, sound and display drivers Windows carries itself, without copy and paste or a screen that follows the window, and the machine's page says so.
+
 ## Linux
 
 Open the same card. It shows one command for your distribution, with a **Copy** button. Paste it into a terminal in the machine. It installs `qemu-guest-agent` and `spice-vdagent` and turns the agent on. Then log out and back in (or restart) so the desktop picks up copy and paste.

@@ -38,6 +38,12 @@ Its page lists why in words: a missing disc, no disk, not enough memory. Power o
 
 Easy Install needs the edition's own key for some discs; the wizard says when. Without Easy Install, answer Windows Setup in the viewer as on a real computer.
 
+If Setup stops on a product key it does not accept, press **Change answers…** on the machine's install card, correct the key or the edition, and the installation starts again.
+
+## "Windows could not apply the unattend answer file's DiskConfiguration setting"
+
+Windows Setup sees no disk. This happened to Windows 7 machines made with version 0.0.8 or older, which gave them a disk Windows 7 has no driver for. Update, then press **Change answers…** on the machine's install card: the machine gets a disk and firmware Windows 7 can use, and the installation starts again. Making the machine again works too.
+
 ## A setting did not change anything
 
 Settings marked **Applies at next power on** take effect after the machine is shut down and started again. A restart inside the system is not enough.
