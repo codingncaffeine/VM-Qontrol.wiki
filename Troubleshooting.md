@@ -44,6 +44,10 @@ If Setup stops on a product key it does not accept, press **Change answers…** 
 
 Windows Setup sees no disk. This happened to Windows 7 machines made with version 0.0.8 or older, which gave them a disk Windows 7 has no driver for. Update, then press **Change answers…** on the machine's install card: the machine gets a disk and firmware Windows 7 can use, and the installation starts again. Making the machine again works too.
 
+## A catalog download fails, or its machine stays on a black screen
+
+The download catalog comes from quickget. When quickget cannot find a system's download (Manjaro, CachyOS, Zorin and Rocky Linux with quickget 4.9.10), VM Qontrol says so: download the disc from the system's own website and choose it as an installer disc image. The catalog's Bazzite entry fetches an older installer that stops on a black screen with current UEFI firmware; use the live disc from bazzite.gg.
+
 ## A setting did not change anything
 
 Settings marked **Applies at next power on** take effect after the machine is shut down and started again. A restart inside the system is not enough.

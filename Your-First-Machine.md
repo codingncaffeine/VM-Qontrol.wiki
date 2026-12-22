@@ -8,7 +8,7 @@ Click **+  New machine** (or press Ctrl+N, or **Create a virtual machine** on th
 |--------|--------------|
 | **Installer disc image** | Pick an `.iso` you downloaded (**Choose disc image…**, or drop the file on the page). The system on it is detected. |
 | **Download a system** | Pick from the catalog. VM Qontrol downloads and checks it. |
-| **Ready-made Linux** | Ubuntu, Debian, Fedora or Alpine from the distribution's own cloud image, ready in seconds with no installer. See below. |
+| **Ready-made Linux** | Ubuntu, Debian, Fedora, Alpine or Arch from the distribution's own cloud image, ready in seconds with no installer. See below. |
 | **Install later** | Makes the machine now with an empty disk. Attach an installer from Settings later. |
 | **From a template** | Makes a copy of a template. See below. |
 
@@ -37,6 +37,12 @@ If you did not set it up in the wizard, the machine's page offers **Set up Easy 
 
 If a product key, edition, name or password turns out wrong after the installation has started, press **Change answers…** on that card. The pages open with what you entered; nothing changes until the last page, where the machine is turned off, what Setup has installed so far is erased, and the installation starts again.
 
+Easy Install answers installer discs. A live disc that starts a desktop (Fedora Workstation Live, Bazzite) is installed from that desktop by hand, and Easy Install is not offered for it.
+
+## Bazzite
+
+A Bazzite disc is recognized by its label or file name. Bazzite runs on UEFI firmware only, so UEFI is set and choosing BIOS shows a warning; the machine gets a 120 GB disk (50 GB is Bazzite's minimum) and at least 8 GB of memory. Use the live disc from bazzite.gg and install from its desktop.
+
 ## Windows 7
 
 A Windows 7 disc installs itself too. The wizard chooses the edition the disc was made for (a Windows 7 Ultimate disc also holds the Home and Professional editions) and, when you enter no product key, installs with the disc's own setup key; Windows then asks for your license in the usual 30 days. A key you enter must be for the edition chosen.
@@ -49,7 +55,7 @@ The **Hardware** page marks one firmware as **(recommended)** and says why: UEFI
 
 ## Ready-made Linux
 
-Pick an image (Ubuntu 26.04 or 24.04 LTS, Debian 13 or 12, the newest Fedora Cloud, or Alpine). It comes from the
+Pick an image (Ubuntu 26.04 or 24.04 LTS, Debian 13 or 12, the newest Fedora Cloud, Alpine, or Arch Linux). It comes from the
 distribution's own server, is checked against the checksum the distribution publishes, and is kept, so the next machine
 from it takes seconds. The machine gets its own copy of the disk, grown to the size you choose.
 
